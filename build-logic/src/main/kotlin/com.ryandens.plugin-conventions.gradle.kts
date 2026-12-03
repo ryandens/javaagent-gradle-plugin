@@ -42,8 +42,8 @@ tasks {
         compilerOptions {
             jvmTarget = JvmTarget.JVM_17
             allWarningsAsErrors.set(true)
-            languageVersion.set(KotlinVersion.KOTLIN_2_2)
-            apiVersion.set(KotlinVersion.KOTLIN_2_2)
+            languageVersion.set(KotlinVersion.KOTLIN_2_3)
+            apiVersion.set(KotlinVersion.KOTLIN_2_3)
         }
     }
 }
